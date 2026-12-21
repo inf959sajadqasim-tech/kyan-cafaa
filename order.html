@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyan Cafe - Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>KYAN <span>كيان</span></h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="order.html">Order</a>
+    </nav>
+</header>
+
+<main>
+    <section class="order-hero">
+        <h2>Our Menu</h2>
+        <p>Choose your favorite drink and enjoy it with Kyan Cafe!</p>
+    </section>
+
+    <section class="order-menu">
+
+        <div class="order-card">
+            <img src="images/coffee.jpeg" alt="Coffee">
+            <h3>Classic Coffee</h3>
+            <p>Fresh and delicious coffee.</p>
+            <div class="price-order">
+                <span>3,000 IQD</span>
+                <a href="#orderForm">Order</a>
+            </div>
+        </div>
+
+        <div class="order-card">
+            <img src="images/cappuccino.jpeg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Rich coffee with creamy milk.</p>
+            <div class="price-order">
+                <span>4,000 IQD</span>
+                <a href="#orderForm">Order</a>
+            </div>
+        </div>
+
+        <div class="order-card">
+            <img src="images/latte.jpeg" alt="Latte">
+            <h3>Cafe Latte</h3>
+            <p>Smooth coffee and fresh milk.</p>
+            <div class="price-order">
+                <span>4,500 IQD</span>
+                <a href="#orderForm">Order</a>
+            </div>
+        </div>
+
+        <div class="order-card">
+            <img src="images/icedcoffee.jpeg" alt="Iced Coffee">
+            <h3>Iced Coffee</h3>
+            <p>Refreshing cold coffee.</p>
+            <div class="price-order">
+                <span>5,000 IQD</span>
+                <a href="#orderForm">Order</a>
+            </div>
+        </div>
+
+        <div class="order-card">
+            <img src="images/juice.jpeg" alt="Fresh Juice">
+            <h3>Fresh Juice</h3>
+            <p>Fresh and fruity drinks.</p>
+            <div class="price-order">
+                <span>4,000 IQD</span>
+                <a href="#orderForm">Order</a>
+            </div>
+        </div>
+
+        <div class="order-card">
+            <img src="images/milkshake.jpeg" alt="Milkshake">
+            <h3>Milkshake</h3>
+            <p>Sweet and creamy milkshake.</p>
+            <div class="price-order">
+                <span>5,000 IQD</span>
+                <a href="#orderForm">Order</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="order-form" id="orderForm">
+        <h2>Place Your Order</h2>
+
+        <form>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label for="product">Choose Your Drink</label>
+            <select id="product" required>
+                <option value="">Select a drink</option>
+                <option>Classic Coffee</option>
+                <option>Cappuccino</option>
+                <option>Cafe Latte</option>
+                <option>Iced Coffee</option>
+                <option>Fresh Juice</option>
+                <option>Milkshake</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="1" value="1" required>
+
+            <label for="address">Delivery Address</label>
+            <textarea id="address" placeholder="Enter your address" required></textarea>
+
+            <button type="submit">Confirm Order</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Kyan Cafe | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
